@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-j7r2-xppq-m353",
+  "aliases": [
+    "CVE-2026-140000"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "websocket-driver"
+      },
+      "symbols": [
+        "slice"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/faye/websocket-driver-node/commit/93c3c5fc43e40726eaa3c25d13d200f0ec12cfed",
+    "excerpt": "in the input queue, the `Buffer.slice()` method"
+  }
+}

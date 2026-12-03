@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-6cf5-gc4q-fm3x",
+  "aliases": [
+    "CVE-2026-128119"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@sveltejs/kit"
+      },
+      "symbols": [
+        "batch"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/sveltejs/kit/commit/2c190febe78a15cac21be539ed9e99dc2d414b60",
+    "excerpt": "in circumstances, private (non-exported) `query.batch` functions"
+  }
+}

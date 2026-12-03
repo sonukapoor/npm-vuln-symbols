@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-6jpm-p5cq-9q44",
+  "aliases": [
+    "CVE-2026-140012"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "terser"
+      },
+      "symbols": [
+        "turn"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/terser/terser/commit/a63e814e816405e1d9cad106b1aeaa29c5c12bdc",
+    "excerpt": "in turn, we call Terser's minify function"
+  }
+}
