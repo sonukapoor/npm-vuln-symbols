@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-mfr8-8qww-v76h",
+  "aliases": [
+    "CVE-2026-119790"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "next"
+      },
+      "symbols": [
+        "unstable_cache"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/vercel/next.js/commit/d605874e5a4b8b6b7dca1b6e07bcabb44d0e2e5b",
+    "excerpt": "through `unstable_cache()`, and that function"
+  }
+}

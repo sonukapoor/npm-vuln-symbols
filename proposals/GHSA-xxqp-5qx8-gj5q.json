@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-xxqp-5qx8-gj5q",
+  "aliases": [
+    "CVE-2026-63341"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "aedes"
+      },
+      "symbols": [
+        "_split_words"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/moscajs/aedes/commit/b9024faa4cb416c4c6980760b4d7f55336315f2d",
+    "excerpt": "within the qlobber._split_words function"
+  }
+}
