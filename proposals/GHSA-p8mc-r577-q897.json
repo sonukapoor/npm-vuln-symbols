@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-p8mc-r577-q897",
+  "aliases": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "convex"
+      },
+      "symbols": [
+        "key"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "excerpt": "in key, it can push functions"
+  }
+}

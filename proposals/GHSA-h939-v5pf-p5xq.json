@@ -1,0 +1,24 @@
+{
+  "id": "GHSA-h939-v5pf-p5xq",
+  "aliases": [
+    "CVE-2026-113777"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@saulx/utils"
+      },
+      "symbols": [
+        "deepMergeArrays",
+        "deepMerge"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/atelier-saulx/utils/commit/12a8dd1dfbeae391be59faeffbf8da1912725225",
+    "excerpt": "in the\n`deepMergeArrays()` and `deepMerge()` functions"
+  }
+}

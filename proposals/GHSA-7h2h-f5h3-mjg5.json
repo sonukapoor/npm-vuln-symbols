@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-7h2h-f5h3-mjg5",
+  "aliases": [
+    "CVE-2026-129311"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@enclave-vm/core"
+      },
+      "symbols": [
+        "validation"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/agentfront/enclave/commit/59aa24c56815466584ea8f84a122332201fb3067",
+    "excerpt": "In the default configuration (double VM, validation and transformation on, no custom globals) a script could obtain a function"
+  }
+}

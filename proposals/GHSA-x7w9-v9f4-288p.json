@@ -1,0 +1,21 @@
+{
+  "id": "GHSA-x7w9-v9f4-288p",
+  "aliases": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "convex"
+      },
+      "symbols": [
+        "key"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/convex/convex-backend/commit/58a14389d5752cc9c3303f6fe71a1d942453c821",
+    "excerpt": "in key, it can push functions"
+  }
+}
