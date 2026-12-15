@@ -1,0 +1,24 @@
+{
+  "id": "GHSA-xvcc-vqjv-phqh",
+  "aliases": [
+    "CVE-2026-63496"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@augment-vir/node"
+      },
+      "symbols": [
+        "searchPattern",
+        "grep"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/electrovir/augment-vir/commit/9e1a3592903a56e500959be72276ede1708c3437",
+    "excerpt": "via Unsanitized `searchPattern`\n\n### Summary\n\nThe `grep()` function"
+  }
+}

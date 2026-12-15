@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-f3mh-rxg3-f5g2",
+  "aliases": [
+    "CVE-2026-119346"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "next"
+      },
+      "symbols": [
+        "NextResponse"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/vercel/next.js/commit/809be725f033ec7aa4c658ba2b7a084cb039d1f2",
+    "excerpt": "through `NextResponse` on Edge runtime routes — App Router route handlers and Pages Router Edge API"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-vr58-973w-rrxh",
+  "aliases": [
+    "CVE-2026-137194"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "protobufjs"
+      },
+      "symbols": [
+        "fromObject"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/protobufjs/protobuf.js/commit/3dd064e3e7ed0fad6e134947d0cd0287ac58ddbd",
+    "excerpt": "through runtime/reflection `fromObject` APIs"
+  }
+}

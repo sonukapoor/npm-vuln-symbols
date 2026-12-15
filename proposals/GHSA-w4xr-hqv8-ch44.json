@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-w4xr-hqv8-ch44",
+  "aliases": [
+    "CVE-2026-125332"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "node-forge"
+      },
+      "symbols": [
+        "error"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/digitalbazaar/forge/commit/1d9816d333c23c523ef2bd8b24282c87db2654ef",
+    "excerpt": "through the connection's `error` callback, when the ServerHello selects any compression method"
+  }
+}

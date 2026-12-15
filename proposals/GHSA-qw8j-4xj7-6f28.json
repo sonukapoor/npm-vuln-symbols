@@ -1,0 +1,21 @@
+{
+  "id": "GHSA-qw8j-4xj7-6f28",
+  "aliases": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "convex"
+      },
+      "symbols": [
+        "key"
+      ]
+    }
+  ],
+  "evidence": {
+    "source": "advisory_text",
+    "confidence": "medium",
+    "fixCommit": "https://github.com/convex/convex-backend/commit/6b0fa7556950b44ebffc52bcb9b4ef11c7047d7e",
+    "excerpt": "in key, the attacker deploys functions"
+  }
+}
